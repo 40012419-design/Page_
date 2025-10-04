@@ -1,0 +1,30 @@
+/* Style de base pour toute la page */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0; /* gris clair */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* hauteur = tout l'écran */
+}
+
+/* Bloc centré */
+.container {
+    text-align: center;
+}
+
+/* Nom principal */
+h1 {
+    font-size: 3rem;
+    color: #333;
+    margin: 0;
+}
+
+/* Texte d'accueil */
+p {
+    font-size: 1.3rem;
+    color: #555;
+    margin-top: 10px;
+}
